@@ -6,6 +6,9 @@
     <meta name="description" content="Portafolio grupal de Desarrollo Web I">
     <title>Portafolio Web I | Proyecto Grupal</title>
 
+    <!-- Bootstrap local -->
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+
     <!-- Estilos generales -->
     <link rel="stylesheet" href="assets/estilos.css">
 </head>
@@ -34,18 +37,22 @@
         <!-- PRESENTACIÓN DEL PROYECTO -->
         <section class="hero-section" id="inicio">
             <div class="container">
-                <p class="eyebrow">DESARROLLO WEB I · PROYECTO FINAL</p>
-                <h1>
-                    Portafolio Digital
-                    <span>del Semestre</span>
-                </h1>
-                <p class="hero-description">
-                    Sitio web colaborativo que reúne las prácticas, ejercicios y trabajos
-                    desarrollados durante el semestre en HTML, CSS, JavaScript, Bootstrap
-                    y control de versiones con Git y GitHub.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#integrantes" class="btn-primary">Ver portafolios</a>
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <p class="eyebrow">DESARROLLO WEB I · PROYECTO FINAL</p>
+                        <h1>
+                            Portafolio Digital
+                            <span>del Semestre</span>
+                        </h1>
+                        <p class="hero-description">
+                            Sitio web colaborativo que reúne las prácticas, ejercicios y trabajos
+                            desarrollados durante el semestre en HTML, CSS, JavaScript, Bootstrap
+                            y control de versiones con Git y GitHub.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#integrantes" class="btn-primary">Ver portafolios</a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -59,24 +66,28 @@
                     <p>Selecciona un portafolio individual para revisar las actividades del semestre.</p>
                 </div>
 
-                <div class="team-grid">
-                    <div class="profile-card">
-                        <div class="profile-initials">ZA</div>
-                        <h2>Zerriech Antelo</h2>
-                        <p>Estudiante 1 · Ingeniería de Sistemas Informáticos</p>
-                        <div class="profile-tag">Rama: estudiante1</div>
-                        <div class="hero-buttons" style="justify-content: center; margin-top: 22px;">
-                            <a href="estudiante1/index.html" class="btn-primary">Abrir portafolio</a>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="profile-card h-100">
+                            <div class="profile-initials">ZA</div>
+                            <h2>Zerriech Antelo</h2>
+                            <p>Estudiante 1 · Ingeniería de Sistemas Informáticos</p>
+                            <div class="profile-tag">Rama: estudiante1</div>
+                            <div class="hero-buttons justify-content-center mt-4">
+                                <a href="estudiante1/index.html" class="btn-primary">Abrir portafolio</a>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="profile-card">
-                        <div class="profile-initials">E2</div>
-                        <h2>Jorge Sebastián Villarroel</h2>
-                        <p>Estudiante 2 · Ingeniería de Sistemas Informáticos</p>
-                        <div class="profile-tag">Rama: estudiante2</div>
-                        <div class="hero-buttons" style="justify-content: center; margin-top: 22px;">
-                            <a href="estudiante2/index.html" class="btn-secondary">Abrir portafolio</a>
+                    <div class="col-md-6">
+                        <div class="profile-card h-100">
+                            <div class="profile-initials">E2</div>
+                            <h2>Jorge Sebastián Villarroel</h2>
+                            <p>Estudiante 2 · Ingeniería de Sistemas Informáticos</p>
+                            <div class="profile-tag">Rama: estudiante2</div>
+                            <div class="hero-buttons justify-content-center mt-4">
+                                <a href="estudiante2/index.html" class="btn-secondary">Abrir portafolio</a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -88,11 +99,14 @@
     <!-- PIE DE PÁGINA -->
     <footer class="site-footer">
         <div class="container">
-            <p>
+            <p class="mb-0">
                 &copy; <span id="year"></span> Portafolio Grupal · Desarrollo Web I
             </p>
         </div>
     </footer>
+
+    <!-- Bootstrap JS local -->
+    <script src="assets/bootstrap/js/bootstrap.bundle.min.js"></script>
 
     <!-- Script general -->
     <script src="assets/script.js"></script>
