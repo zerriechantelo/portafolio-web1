@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio individual de trabajos de Desarrollo Web I">
+    <title>Mi portafolio | Zerriech Antelo</title>
+
+    <!-- Estilos generales -->
+    <link rel="stylesheet" href="../assets/estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="#inicio" class="brand">
+                ZA <span>PORTAFOLIO</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="site-nav">
+                <a href="../index.html">Inicio grupal</a>
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="#actividades">Mis actividades</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN -->
+        <section class="hero-section" id="inicio">
+            <div class="container hero-grid">
+                <div>
+                    <p class="eyebrow">DESARROLLO WEB I · ESTUDIANTE 1</p>
+                    <h1>
+                        Hola, soy
+                        <span>Zerriech Antelo</span>
+                    </h1>
+                    <p class="hero-description">
+                        Bienvenido a mi portafolio digital. Aquí recopilo las actividades,
+                        prácticas y proyectos desarrollados durante el semestre en Desarrollo Web I.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#actividades" class="btn-primary">Ver mis actividades</a>
+                        <a href="#sobre-mi" class="btn-secondary">Conocer más</a>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="profile-card">
+                        <div class="profile-initials">ZA</div>
+                        <h2>Zerriech Antelo</h2>
+                        <p>Ingeniería de Sistemas Informáticos</p>
+                        <div class="profile-tag">HTML · CSS · JavaScript</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE MÍ -->
+        <section class="section" id="sobre-mi">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">UN POCO SOBRE MÍ</p>
+                    <h2>¿Quién soy?</h2>
+                </div>
+
+                <div class="about-card">
+                    <p>
+                        Soy estudiante de Ingeniería de Sistemas Informáticos en Univalle Santa Cruz.
+                        En esta sección muestro mi progreso durante el semestre trabajando con
+                        maquetación web, estilos, interactividad y control de versiones.
+                    </p>
+
+                    <h3>Tecnologías trabajadas</h3>
+
+                    <div class="technology-list">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Bootstrap</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACTIVIDADES -->
+        <section class="section activities-section" id="actividades">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">MI APRENDIZAJE</p>
+                    <h2>Mis actividades</h2>
+                    <p>Cada tarjeta incluirá título, descripción, captura de pantalla y vista previa real.</p>
+                </div>
+
+                <div id="lista-actividades" class="activities-empty">
+                    <h3>Actividades por cargar</h3>
+                    <p>Aquí iremos agregando cada trabajo realizado durante el semestre.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>
+                &copy; <span id="year"></span> Zerriech Antelo | Portafolio de Desarrollo Web I
+            </p>
+        </div>
+    </footer>
+
+    <!-- Script general -->
+    <script src="../assets/script.js"></script>
+</body>
+</html>
