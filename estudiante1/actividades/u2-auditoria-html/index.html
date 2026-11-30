@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Actividad 6: U2 - Auditoría HTML de freeCodeCamp">
+    <title>Auditoría HTML | Actividad U2</title>
+
+    <!-- Bootstrap y estilos generales del portafolio -->
+    <link rel="stylesheet" href="../../../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../../assets/estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="../../index.html" class="brand">
+                ZA <span>PORTAFOLIO</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="site-nav">
+                <a href="../../../index.html">Inicio grupal</a>
+                <a href="../../index.html">Mi portafolio</a>
+                <a href="../../index.html#actividades">Actividades</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <div class="d-flex flex-wrap gap-3 mb-4">
+                <a href="../../index.html#actividades" class="btn-secondary">← Volver a mis actividades</a>
+                <a href="auditoriahtml.docx" class="btn-primary" download>
+                    Descargar bitácora (.docx)
+                </a>
+            </div>
+
+            <div class="about-card">
+                <p class="eyebrow">UNIDAD 2 · PROGRAMACIÓN WEB I</p>
+                <h1 class="mb-3">U2 — Auditoría HTML (freeCodeCamp)</h1>
+                <p>
+                    Bitácora técnica elaborada mediante inspección en el navegador (Herramientas de
+                    Desarrollador / Inspeccionar) sobre la página principal de <strong>freeCodeCamp</strong>,
+                    documentando etiqueta, ubicación y propósito de uso.
+                </p>
+
+                <h3>Categorías de etiquetas auditadas</h3>
+                <ul class="mb-4">
+                    <li><strong>Estructurales:</strong> <code>&lt;body&gt;</code>, <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;div&gt;</code> y <code>&lt;footer&gt;</code>.</li>
+                    <li><strong>Texto:</strong> <code>&lt;h1&gt;</code>, <code>&lt;h2&gt;</code>, <code>&lt;h3&gt;</code>, <code>&lt;p&gt;</code>, <code>&lt;strong&gt;</code>, <code>&lt;span&gt;</code> y <code>&lt;blockquote&gt;</code>.</li>
+                    <li><strong>Enlaces y listas:</strong> <code>&lt;a&gt;</code>, <code>&lt;ul&gt;</code> y <code>&lt;li&gt;</code>.</li>
+                    <li><strong>Formularios e interactivos:</strong> <code>&lt;form&gt;</code>, <code>&lt;label&gt;</code>, <code>&lt;input&gt;</code> y <code>&lt;button&gt;</code>.</li>
+                    <li><strong>Imágenes, gráficos y SVG:</strong> <code>&lt;img&gt;</code>, <code>&lt;svg&gt;</code>, <code>&lt;path&gt;</code>, <code>&lt;g&gt;</code>, <code>&lt;polygon&gt;</code>, <code>&lt;use&gt;</code>, <code>&lt;defs&gt;</code> y <code>&lt;text&gt;</code>.</li>
+                    <li><strong>Etiquetas técnicas:</strong> <code>&lt;script&gt;</code>, <code>&lt;noscript&gt;</code> e <code>&lt;iframe&gt;</code>.</li>
+                </ul>
+
+                <h3>Capturas de evidencia</h3>
+                <div class="row g-4 mt-1">
+                    <div class="col-md-6 text-center">
+                        <img src="captura.png" alt="Carátula de Auditoría HTML" class="img-fluid rounded shadow-sm">
+                        <p class="text-muted mt-2 mb-0">Carátula del reporte</p>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <img src="captura2.png" alt="Bitácora técnica e inventario de etiquetas HTML" class="img-fluid rounded shadow-sm">
+                        <p class="text-muted mt-2 mb-0">Bitácora técnica e inventario de etiquetas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <div class="container">
+            <p class="mb-0">
+                &copy; <span id="year"></span> Zerriech Antelo | Portafolio de Desarrollo Web I
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS y script general -->
+    <script src="../../../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../../../assets/script.js"></script>
+</body>
+</html>

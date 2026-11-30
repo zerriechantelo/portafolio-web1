@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Actividad 5: U2 - Práctica de tablas y formularios en HTML">
+    <title>Práctica tablas y formularios | Actividad U2</title>
+
+    <!-- Bootstrap y estilos generales del portafolio -->
+    <link rel="stylesheet" href="../../../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../../assets/estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="../../index.html" class="brand">
+                ZA <span>PORTAFOLIO</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="site-nav">
+                <a href="../../../index.html">Inicio grupal</a>
+                <a href="../../index.html">Mi portafolio</a>
+                <a href="../../index.html#actividades">Actividades</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <div class="d-flex flex-wrap gap-3 mb-4">
+                <a href="../../index.html#actividades" class="btn-secondary">← Volver a mis actividades</a>
+                <a href="tablasyformularios.html" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                    Abrir práctica original (.html)
+                </a>
+                <a href="tablasyformularios.html" download class="btn-secondary">
+                    Descargar HTML
+                </a>
+            </div>
+
+            <div class="about-card">
+                <p class="eyebrow">UNIDAD 2 · PROGRAMACIÓN WEB I</p>
+                <h1 class="mb-3">U2 — Práctica de tablas y formularios</h1>
+                <p>
+                    Práctica de maquetación HTML enfocada en la estructura de tablas de datos
+                    (<code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;td&gt;</code>, <code>colspan</code>)
+                    y formularios interactivos (<code>&lt;form&gt;</code>, <code>&lt;input&gt;</code>,
+                    <code>&lt;textarea&gt;</code>, <code>&lt;select&gt;</code>, <code>reset</code> y <code>submit</code>)[cite: 10].
+                </p>
+
+                <h3>Elementos trabajados en la práctica</h3>
+                <ul class="mb-4">
+                    <li><strong>Tabla de datos:</strong> distribución numérica con celdas combinadas mediante <code>colspan="2"</code> y fondo personalizado.</li>
+                    <li><strong>Formulario académico:</strong> campos para materia, docente, descripción (<code>&lt;textarea&gt;</code>) y selección de universidad (<code>Univalle</code>, <code>Utepsa</code>, <code>UPSA</code>).</li>
+                    <li><strong>Tabla de etiquetas de entrada:</strong> ejemplos prácticos con <code>&lt;input type="password"&gt;</code> y <code>&lt;input type="email"&gt;</code>.</li>
+                </ul>
+
+                <h3>Capturas de evidencia</h3>
+                <div class="row g-4 mt-1">
+                    <div class="col-md-6 text-center">
+                        <img src="tablasyformularios1.PNG" alt="Captura 1 de código y vista previa de tablas y formularios" class="img-fluid rounded shadow-sm">
+                        <p class="text-muted mt-2 mb-0">Código y vista previa (Parte 1)</p>
+                    </div>
+                    <div class="col-md-6 text-center">
+                        <img src="tablasyformularios2.PNG" alt="Captura 2 de código y vista previa de tablas y formularios" class="img-fluid rounded shadow-sm">
+                        <p class="text-muted mt-2 mb-0">Código y vista previa (Parte 2)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <div class="container">
+            <p class="mb-0">
+                &copy; <span id="year"></span> Zerriech Antelo | Portafolio de Desarrollo Web I
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS y script general -->
+    <script src="../../../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../../../assets/script.js"></script>
+</body>
+</html>

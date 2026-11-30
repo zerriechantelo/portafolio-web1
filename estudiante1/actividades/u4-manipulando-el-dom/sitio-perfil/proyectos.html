@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio académico y perfil profesional.">
+  <title>Proyectos | Portafolio de Zerriech</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="page-projects">
+<nav class="navbar navbar-expand-lg navbar-dark site-nav sticky-top">
+  <div class="container"><a class="navbar-brand fw-bold" href="index.html">ZA<span>.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainMenu"><ul class="navbar-nav ms-auto gap-lg-2"><li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li><li class="nav-item"><a class="nav-link" href="perfil.html">Perfil</a></li><li class="nav-item"><a class="nav-link" href="experiencia.html">Experiencia</a></li><li class="nav-item"><a class="nav-link" href="formacion.html">Formación</a></li><li class="nav-item"><a class="nav-link active" href="proyectos.html" aria-current="page">Proyectos</a></li><li class="nav-item"><a class="nav-link" href="referencias.html">Referencias</a></li></ul></div>
+  </div>
+</nav>
+<main class="container py-5 projects-layout">
+  <header class="projects-header"><div><p class="eyebrow-projects">LABORATORIO PERSONAL</p><h1 class="display-4 fw-bold">Proyectos en<br><span>construcción.</span></h1></div><p>Una selección de trabajos y ejercicios académicos que muestran lo que voy aprendiendo en programación, desarrollo web y redes.</p></header>
+  <section class="project-gallery row g-4 mt-2">
+    <div class="col-md-6 col-xl-4"><article class="project-tile project-web h-100"><div class="project-number">01 / WEB</div><div class="project-symbol">&lt;/&gt;</div><h2 class="h4 fw-bold">Sitio web con Bootstrap</h2><p>Diseño de una página temática con menú, tarjetas, componentes y distribución adaptable.</p><div class="project-pills"><span>HTML</span><span>Bootstrap</span></div></article></div>
+    <div class="col-md-6 col-xl-4"><article class="project-tile project-code h-100"><div class="project-number">02 / C++</div><div class="project-symbol">{ }</div><h2 class="h4 fw-bold">Registro de información</h2><p>Ejercicio de programación para registrar y mostrar datos mediante estructuras, arreglos y funciones.</p><div class="project-pills"><span>C++</span><span>Programación</span></div></article></div>
+    <div class="col-md-12 col-xl-4"><article class="project-tile project-network h-100"><div class="project-number">03 / REDES</div><div class="project-symbol">⌘</div><h2 class="h4 fw-bold">Simulación de red LAN</h2><p>Práctica de conexión de computadoras y dispositivos de red, con direccionamiento y pruebas de comunicación.</p><div class="project-pills"><span>Packet Tracer</span><span>Redes</span></div></article></div>
+    <div class="col-md-6 col-xl-4"><article class="project-tile project-statistics h-100"><div class="project-number">04 / ESTADÍSTICA COMPUTACIONAL</div><div class="project-symbol">∑</div><h2 class="h4 fw-bold">Ejercicios de probabilidad y distribuciones</h2><p>Resolución de problemas académicos sobre distribución binomial, distribución normal y aproximaciones estadísticas.</p><div class="project-pills"><span>Probabilidad</span><span>Distribución normal</span></div></article></div>
+    <div class="col-md-6 col-xl-4"><article class="project-tile project-database h-100"><div class="project-number">05 / BASE DE DATOS I</div><div class="project-symbol">▤</div><h2 class="h4 fw-bold">Diseño y normalización de datos</h2><p>Ejercicios de modelado relacional, identificación de claves y aplicación de las formas normales hasta FNBC.</p><div class="project-pills"><span>Modelo relacional</span><span>Normalización</span></div></article></div>
+    <div class="col-md-12 col-xl-4"><article class="project-tile project-robotics h-100"><div class="project-number">06 / ROBÓTICA APLICADA</div><div class="project-symbol">⚙</div><h2 class="h4 fw-bold">Prácticas de Arduino y circuitos</h2><p>Actividades introductorias con Arduino Uno y simulación de circuitos electrónicos mediante Proteus.</p><div class="project-pills"><span>Arduino Uno</span><span>Proteus</span></div></article></div>
+  </section>
+  <section class="project-builder mt-5 p-4 p-lg-5"><div class="row g-4"><div class="col-lg-5"><p class="eyebrow-projects">DEMOSTRACIÓN DEL DOM</p><h2 class="h3 fw-bold">Añadir otro proyecto</h2><p>Escribe un título. JavaScript creará un nuevo elemento en la lista y permitirá eliminarlo.</p><form id="formProyecto" novalidate><label for="nombreProyecto" class="form-label fw-semibold">Nombre del proyecto</label><input id="nombreProyecto" class="form-control form-control-lg" type="text" maxlength="55" placeholder="Ej.: Calculadora en C++" required><div class="d-flex justify-content-between mt-1"><small>Máximo 55 caracteres</small><small id="contadorCaracteres">0/55</small></div><button type="submit" class="btn btn-dark mt-3">+ Agregar a la lista</button><p id="mensajeProyecto" class="small mt-2 mb-0" aria-live="polite"></p></form></div><div class="col-lg-7"><h3 class="h5 fw-bold mb-3">Lista dinámica</h3><ul id="listaProyectos" class="list-group project-list"><li class="list-group-item text-secondary">Todavía no se agregaron proyectos.</li></ul></div></div></section>
+</main>
+<footer class="site-footer"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>Portafolio académico · Zerriech A.</span><span>Trabajo práctico U4 — Manipulando el DOM · 2026</span></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

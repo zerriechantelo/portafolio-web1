@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Actividad 7: U2 - CSS y style">
+    <title>CSS y style | Actividad U2</title>
+
+    <!-- Bootstrap y estilos generales del portafolio -->
+    <link rel="stylesheet" href="../../../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../../assets/estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="../../index.html" class="brand">
+                ZA <span>PORTAFOLIO</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="site-nav">
+                <a href="../../../index.html">Inicio grupal</a>
+                <a href="../../index.html">Mi portafolio</a>
+                <a href="../../index.html#actividades">Actividades</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <div class="d-flex flex-wrap gap-3 mb-4">
+                <a href="../../index.html#actividades" class="btn-secondary">← Volver a mis actividades</a>
+                <a href="practica-css.html" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                    Abrir práctica original (.html)
+                </a>
+                <a href="practica-css.html" download class="btn-secondary">
+                    Descargar HTML
+                </a>
+            </div>
+
+            <div class="about-card">
+                <p class="eyebrow">UNIDAD 2 · PROGRAMACIÓN WEB I</p>
+                <h1 class="mb-3">U2 — CSS y style</h1>
+                <p>
+                    Práctica introductoria de CSS aplicando estilos en línea (<code>style</code>) y mediante
+                    etiqueta <code>&lt;style&gt;</code> con selectores de etiqueta, ID y clase sobre chistes
+                    de informática, tablas, hipervínculos y lenguajes de programación[cite: 12].
+                </p>
+
+                <h3>Elementos incluidos en la práctica</h3>
+                <ul class="mb-4">
+                    <li><strong>Estilos por ID y en línea:</strong> chistes de informática con propiedades <code>color</code> y <code>background-color</code>.</li>
+                    <li><strong>Tablas y clases:</strong> tabla estilizada con clases <code>.mitabla</code> y <code>.fila0</code>.</li>
+                    <li><strong>Hipervínculos:</strong> enlaces a Google y El Deber con clase <code>.enlace</code>.</li>
+                    <li><strong>Lista de lenguajes:</strong> lista con HTML, CSS y JavaScript coloreados por ID y en negrita con clase <code>.lenguaje</code>[cite: 12].</li>
+                </ul>
+
+                <h3>Evidencia de captura</h3>
+                <div class="text-center mt-3">
+                    <img src="captura.png" alt="Captura de la práctica de CSS y style" class="img-fluid rounded shadow-sm">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <div class="container">
+            <p class="mb-0">
+                &copy; <span id="year"></span> Zerriech Antelo | Portafolio de Desarrollo Web I
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS y script general -->
+    <script src="../../../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../../../assets/script.js"></script>
+</body>
+</html>

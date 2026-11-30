@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Actividad 13: U3 - Bootstrap en local con IA">
+    <title>Bootstrap en local — IA | Actividad U3</title>
+
+    <!-- Bootstrap y estilos generales del portafolio -->
+    <link rel="stylesheet" href="../../../assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../../assets/estilos.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a href="../../index.html" class="brand">
+                ZA <span>PORTAFOLIO</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="site-nav">
+                <a href="../../../index.html">Inicio grupal</a>
+                <a href="../../index.html">Mi portafolio</a>
+                <a href="../../index.html#actividades">Actividades</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <div class="d-flex flex-wrap gap-3 mb-4">
+                <a href="../../index.html#actividades" class="btn-secondary">← Volver a mis actividades</a>
+                <a href="bolivia-turistica.html" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                    Abrir sitio original (.html)
+                </a>
+                <a href="bolivia-turistica.html" download class="btn-secondary">
+                    Descargar HTML
+                </a>
+            </div>
+
+            <div class="about-card">
+                <p class="eyebrow">UNIDAD 3 · PROGRAMACIÓN WEB I</p>
+                <h1 class="mb-3">U3 — Bootstrap en local (IA)</h1>
+                <p>
+                    Sitio web temático sobre <strong>Bolivia Turística</strong> generado con apoyo de IA,
+                    estructurado con etiquetas semánticas HTML5, sistema de grillas de Bootstrap 5 y
+                    componentes interactivos.
+                </p>
+
+                <h3>Estructura y secciones del sitio</h3>
+                <ul class="mb-4">
+                    <li>Barra de navegación con 5 enlaces (Inicio, Nosotros, Servicios, Destinos y Contacto)</li>
+                    <li>Carrusel de 4 diapositivas con paisajes de Bolivia</li>
+                    <li>Secciones de servicios y tarjetas de destinos (Salar de Uyuni, Lago Titicaca y Parque Nacional Madidi)</li>
+                    <li>Formulario de contacto y pie de página con datos de contacto y enlaces rápidos</li>
+                </ul>
+
+                <h3>Evidencia de captura</h3>
+                <div class="text-center mt-3">
+                    <img src="captura.png" alt="Captura del sitio Bolivia Turística con Bootstrap" class="img-fluid rounded shadow-sm">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <div class="container">
+            <p class="mb-0">
+                &copy; <span id="year"></span> Zerriech Antelo | Portafolio de Desarrollo Web I
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS y script general -->
+    <script src="../../../assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../../../assets/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de Cajas - Ejemplos</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 24px;
+            color: #1f2937;
+        }
+
+        h1 {
+            margin-top: 0;
+            color: #111827;
+        }
+
+        #caja1 {
+            width: 320px;
+            height: 150px;
+            background-color: #dbeafe;
+            border: 3px solid #2563eb;
+            padding: 16px;
+            margin-bottom: 20px;
+        }
+
+        #caja2,
+        .caja-ejemplo {
+            width: 380px;
+            background-color: #dcfce7;
+            border: 3px dashed #16a34a;
+            padding: 18px 22px;
+            margin-bottom: 20px;
+        }
+
+        #caja3,
+        .caja-aviso {
+            width: 440px;
+            background-color: #fef3c7;
+            border: 3px solid #d97706;
+            padding: 16px 20px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Modelo de Cajas — Ejemplos</h1>
+
+    <div id="caja1">
+        <h2>Caja 1 (con altura definida)</h2>
+        <p>Ejemplo de bloque con ancho, alto, relleno interior, borde y margen exterior.</p>
+    </div>
+
+    <div id="caja2" class="caja-ejemplo">
+        <h2>Caja 2 (sin height fijo)</h2>
+        <p>
+            Esta caja no tiene una altura fija (<code>height</code>), por lo que su alto se adapta
+            automáticamente al contenido interno y al <code>padding</code> sin recortarse ni desbordarse.
+        </p>
+    </div>
+
+    <div id="caja3" class="caja-aviso">
+        <h2>Caja 3 (sin height fijo)</h2>
+        <p>
+            Otra caja de ejemplo diseñada sin altura fija para mantener el flujo natural del documento
+            mientras se practican propiedades como <code>margin</code>, <code>padding</code> y <code>border</code>.
+        </p>
+    </div>
+</body>
+</html>

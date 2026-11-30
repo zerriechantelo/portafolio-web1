@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores de Bolivia</title>
+
+    <!-- Bootstrap local -->
+    <link rel="stylesheet" href="../../../../Working%20files/Zerriech%20Asir%20Antelo%20Saldana/U3%20-%20Bootstrap%20examples/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #fffaf0;
+        }
+
+        .navbar, footer {
+            background-color: #6b2418;
+        }
+
+        .navbar-brand {
+            color: #ffe0a3 !important;
+        }
+
+        .nav-link {
+            color: white !important;
+        }
+
+        .nav-link:hover {
+            color: #ffd166 !important;
+        }
+
+        .carousel-item img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            filter: brightness(65%);
+        }
+
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        .titulo {
+            color: #8b3020;
+            font-weight: bold;
+        }
+
+        .card {
+            height: 100%;
+            border: none;
+            box-shadow: 0 4px 12px #00000018;
+        }
+
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .btn-bolivia {
+            background-color: #8b3020;
+            color: white;
+        }
+
+        .btn-bolivia:hover {
+            background-color: #612015;
+            color: white;
+        }
+
+        footer {
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .carousel-item img {
+                height: 300px;
+            }
+
+            .carousel-caption h2 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio">
+                Sabores de Bolivia
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false"
+                    aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#platos">Platos típicos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tradicion">Tradición</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CARRUSEL -->
+    <header id="inicio">
+        <div id="carruselBolivia" class="carousel slide"
+             data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carruselBolivia"
+                        data-bs-slide-to="0" class="active"
+                        aria-label="Diapositiva 1"></button>
+
+                <button type="button" data-bs-target="#carruselBolivia"
+                        data-bs-slide-to="1"
+                        aria-label="Diapositiva 2"></button>
+
+                <button type="button" data-bs-target="#carruselBolivia"
+                        data-bs-slide-to="2"
+                        aria-label="Diapositiva 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Salte%C3%B1as%20bolivianas.jpg?width=1400"
+                         alt="Salteñas tradicionales bolivianas">
+
+                    <div class="carousel-caption">
+                        <h2>El sabor de nuestras raíces</h2>
+                        <p>Descubre la riqueza de la gastronomía boliviana.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sopa%20de%20Man%C3%AD%20de%20Bolivia.jpg?width=1400"
+                         alt="Sopa de maní típica de Bolivia">
+
+                    <div class="carousel-caption">
+                        <h2>Tradición en cada plato</h2>
+                        <p>Recetas que forman parte de nuestra identidad.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Majadito.jpg?width=1400"
+                         alt="Majadito tradicional de Santa Cruz">
+
+                    <div class="carousel-caption">
+                        <h2>Orgullo de nuestra tierra</h2>
+                        <p>Conoce los sabores de las diferentes regiones.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button"
+                    data-bs-target="#carruselBolivia" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+
+            <button class="carousel-control-next" type="button"
+                    data-bs-target="#carruselBolivia" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- PLATOS TIPICOS -->
+    <main>
+        <section id="platos" class="container py-5">
+            <h2 class="titulo text-center mb-3">
+                Platos típicos de Bolivia
+            </h2>
+
+            <p class="text-center mb-4">
+                Nuestra cocina combina ingredientes, costumbres
+                y recetas que pasan de generación en generación.
+            </p>
+
+            <div class="row g-4">
+
+                <!-- SALTEÑAS -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Salte%C3%B1as%20bolivianas.jpg?width=700"
+                             class="card-img-top"
+                             alt="Salteñas bolivianas">
+
+                        <div class="card-body">
+                            <h5 class="card-title titulo">Salteñas</h5>
+                            <p class="card-text">
+                                Empanadas horneadas con un relleno jugoso
+                                de carne o pollo, papa, huevo y especias.
+                            </p>
+                            <a href="https://commons.wikimedia.org/wiki/File:Salte%C3%B1as_bolivianas.jpg"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn btn-bolivia">
+                                Ver imagen
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SOPA DE MANI -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sopa%20de%20Man%C3%AD%20de%20Bolivia.jpg?width=700"
+                             class="card-img-top"
+                             alt="Sopa de maní boliviana">
+
+                        <div class="card-body">
+                            <h5 class="card-title titulo">Sopa de maní</h5>
+                            <p class="card-text">
+                                Una sopa tradicional preparada con maní,
+                                caldo, verduras y otros ingredientes.
+                            </p>
+                            <a href="https://commons.wikimedia.org/wiki/File:Sopa_de_Man%C3%AD_de_Bolivia.jpg"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn btn-bolivia">
+                                Ver imagen
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MAJADITO -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Majadito.jpg?width=700"
+                             class="card-img-top"
+                             alt="Majadito típico cruceño">
+
+                        <div class="card-body">
+                            <h5 class="card-title titulo">Majadito</h5>
+                            <p class="card-text">
+                                Plato típico del oriente boliviano,
+                                preparado con arroz, charque o carne,
+                                huevo y plátano frito.
+                            </p>
+                            <a href="https://commons.wikimedia.org/wiki/File:Majadito.jpg"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn btn-bolivia">
+                                Ver imagen
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TRADICION -->
+        <section id="tradicion" class="py-5 bg-white">
+            <div class="container text-center">
+                <h2 class="titulo mb-3">Una tradición que nos une</h2>
+                <p>
+                    La gastronomía boliviana refleja la diversidad
+                    cultural de sus regiones. Cada plato cuenta una
+                    historia y representa parte de nuestras costumbres.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer class="text-center py-4">
+        <h5>Sabores de Bolivia</h5>
+        <p class="mb-1">Nuestra cultura también se disfruta en la mesa.</p>
+        <small>Proyecto académico elaborado con Bootstrap 5.3</small>
+    </footer>
+
+    <!-- Bootstrap JavaScript local -->
+    <script src="../../../../Working%20files/Zerriech%20Asir%20Antelo%20Saldana/U3%20-%20Bootstrap%20examples/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

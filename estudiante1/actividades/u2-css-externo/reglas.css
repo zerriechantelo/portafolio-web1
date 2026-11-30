@@ -1,0 +1,20 @@
+/*Aqui se coloca reglas CSS
+Utilizando primeramente los selectores*/
+/*utilizamos selectores*/
+#titulo{
+    color:blue;
+}
+.p1{
+    background-color:aqua;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:large; /*tamaño de texto*/
+    font-style:italic; /*cursiva*/
+    font-weight:bold; /*negrita*/
+
+}
+#biografia{
+    background-color:cadetblue
+}
+.listalogros{
+    background-color:aquamarine
+}

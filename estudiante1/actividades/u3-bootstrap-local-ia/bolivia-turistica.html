@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bolivia Turística</title>
+
+    <!-- Bootstrap local -->
+    <link rel="stylesheet" href="../../../../Working%20files/Zerriech%20Asir%20Antelo%20Saldana/U3%20-%20BOOTSTRAP%20EN%20LOCAL%20-%20IA/css/bootstrap.min.css">
+
+    <style>
+        body {
+            background-color: #f5f7f5;
+        }
+
+        .navbar {
+            background-color: #14532d;
+        }
+
+        .navbar .nav-link,
+        .navbar .navbar-brand {
+            color: white;
+        }
+
+        .navbar .nav-link:hover {
+            color: #d9f99d;
+        }
+
+        .carousel-item img {
+            width: 100%;
+            height: 480px;
+            object-fit: cover;
+        }
+
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.55);
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        .seccion {
+            padding: 55px 0;
+        }
+
+        .titulo-seccion {
+            color: #14532d;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            height: 100%;
+            border: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+        }
+
+        .card-img-top {
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .btn-bolivia {
+            background-color: #198754;
+            color: white;
+        }
+
+        .btn-bolivia:hover {
+            background-color: #146c43;
+            color: white;
+        }
+
+        footer {
+            background-color: #14532d;
+            color: white;
+            padding: 30px 0;
+        }
+
+        footer a {
+            color: #d9f99d;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .carousel-item img {
+                height: 300px;
+            }
+
+            .carousel-caption h2 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#inicio">
+                Bolivia Turística
+            </a>
+
+            <button class="navbar-toggler bg-light"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#nosotros">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#destinos">Destinos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- CARRUSEL -->
+    <header id="inicio">
+        <div id="carruselBolivia"
+             class="carousel slide"
+             data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+                <button type="button"
+                        data-bs-target="#carruselBolivia"
+                        data-bs-slide-to="0"
+                        class="active"></button>
+
+                <button type="button"
+                        data-bs-target="#carruselBolivia"
+                        data-bs-slide-to="1"></button>
+
+                <button type="button"
+                        data-bs-target="#carruselBolivia"
+                        data-bs-slide-to="2"></button>
+
+                <button type="button"
+                        data-bs-target="#carruselBolivia"
+                        data-bs-slide-to="3"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <!-- Imagen 1: Salar de Uyuni -->
+                <div class="carousel-item active">
+                    <img
+                        src="https://commons.wikimedia.org/wiki/Special:FilePath/Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_10-12_HDR.JPG?width=1400"
+                        alt="Salar de Uyuni en Potosí, Bolivia">
+
+                    <div class="carousel-caption">
+                        <h2>Salar de Uyuni</h2>
+                        <p>Descubrí el impresionante desierto de sal de Bolivia.</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 2: Lago Titicaca -->
+                <div class="carousel-item">
+                    <img
+                        src="https://commons.wikimedia.org/wiki/Special:FilePath/Copacabana_Titicaca.jpg?width=1400"
+                        alt="Lago Titicaca visto desde Copacabana">
+
+                    <div class="carousel-caption">
+                        <h2>Lago Titicaca</h2>
+                        <p>Disfrutá de los paisajes y la cultura del altiplano.</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 3: Parque Nacional Madidi -->
+                <div class="carousel-item">
+                    <img
+                        src="https://commons.wikimedia.org/wiki/Special:FilePath/Bosque_tropical_Madidi.jpg?width=1400"
+                        alt="Bosque tropical del Parque Nacional Madidi">
+
+                    <div class="carousel-caption">
+                        <h2>Parque Nacional Madidi</h2>
+                        <p>Explorá la biodiversidad de la Amazonía boliviana.</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 4: otra vista del Salar de Uyuni -->
+                <div class="carousel-item">
+                    <img
+                        src="https://commons.wikimedia.org/wiki/Special:FilePath/Salar_de_Uyuni_salt_flat%2C_Potos%C3%AD%2C_Bolivia_-_3_January_2023_%2852616752834%29.jpg?width=1400"
+                        alt="Extensión del Salar de Uyuni">
+
+                    <div class="carousel-caption">
+                        <h2>La belleza de Bolivia</h2>
+                        <p>Viví experiencias únicas en los paisajes bolivianos.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#carruselBolivia"
+                    data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+
+            <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#carruselBolivia"
+                    data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="seccion">
+        <div class="container text-center">
+            <h2 class="titulo-seccion">Conocé Bolivia</h2>
+
+            <p class="lead">
+                Bolivia es un país lleno de diversidad natural,
+                historia, cultura y tradiciones. Desde el altiplano
+                hasta la Amazonía, ofrece destinos sorprendentes
+                para quienes desean conocer sus maravillas.
+            </p>
+
+            <p>
+                En Bolivia Turística te invitamos a descubrir
+                lugares increíbles, disfrutar de sus paisajes
+                y conocer la riqueza cultural de nuestro país.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="seccion bg-white">
+        <div class="container">
+            <h2 class="titulo-seccion text-center">Nuestros servicios</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card text-center p-4">
+                        <div class="card-body">
+                            <h4 class="card-title">Tours turísticos</h4>
+                            <p class="card-text">
+                                Recorridos para descubrir los principales
+                                destinos turísticos de Bolivia.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card text-center p-4">
+                        <div class="card-body">
+                            <h4 class="card-title">Guías turísticos</h4>
+                            <p class="card-text">
+                                Información sobre la historia, cultura
+                                y naturaleza de cada destino.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card text-center p-4">
+                        <div class="card-body">
+                            <h4 class="card-title">Asesoramiento</h4>
+                            <p class="card-text">
+                                Ayuda para organizar viajes y elegir
+                                los lugares que querés visitar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- DESTINOS -->
+    <section id="destinos" class="seccion">
+        <div class="container">
+            <h2 class="titulo-seccion text-center">
+                Destinos turísticos de Bolivia
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- SALAR DE UYUNI -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img
+                            src="https://commons.wikimedia.org/wiki/Special:FilePath/Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_10-12_HDR.JPG?width=800"
+                            class="card-img-top"
+                            alt="Salar de Uyuni, departamento de Potosí">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Salar de Uyuni</h5>
+
+                            <p class="card-text">
+                                Ubicado en Potosí, es uno de los salares
+                                más grandes del mundo y uno de los
+                                destinos más reconocidos de Bolivia.
+                            </p>
+
+                            <a href="https://es.wikipedia.org/wiki/Salar_de_Uyuni"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-bolivia">
+                                Conocer más
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LAGO TITICACA -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img
+                            src="https://commons.wikimedia.org/wiki/Special:FilePath/Copacabana_Titicaca.jpg?width=800"
+                            class="card-img-top"
+                            alt="Lago Titicaca desde Copacabana, Bolivia">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Lago Titicaca</h5>
+
+                            <p class="card-text">
+                                Situado en el altiplano, destaca por
+                                sus aguas, sus paisajes y las
+                                tradiciones de las comunidades locales.
+                            </p>
+
+                            <a href="https://es.wikipedia.org/wiki/Lago_Titicaca"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-bolivia">
+                                Conocer más
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PARQUE NACIONAL MADIDI -->
+                <div class="col-md-4">
+                    <div class="card">
+                        <img
+                            src="https://commons.wikimedia.org/wiki/Special:FilePath/Bosque_tropical_Madidi.jpg?width=800"
+                            class="card-img-top"
+                            alt="Bosque tropical del Parque Nacional Madidi">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Parque Nacional Madidi</h5>
+
+                            <p class="card-text">
+                                Ubicado en el departamento de La Paz,
+                                protege una extraordinaria variedad
+                                de ecosistemas y especies naturales.
+                            </p>
+
+                            <a href="https://es.wikipedia.org/wiki/Parque_nacional_Madidi"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="btn btn-bolivia">
+                                Conocer más
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="seccion bg-white">
+        <div class="container">
+            <h2 class="titulo-seccion text-center">Contacto</h2>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+
+                    <form action="#" method="post">
+
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">
+                                Nombre completo
+                            </label>
+
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="nombre"
+                                name="nombre"
+                                placeholder="Ingresá tu nombre"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="correo" class="form-label">
+                                Correo electrónico
+                            </label>
+
+                            <input
+                                type="email"
+                                class="form-control"
+                                id="correo"
+                                name="correo"
+                                placeholder="ejemplo@correo.com"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">
+                                Asunto
+                            </label>
+
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="asunto"
+                                name="asunto"
+                                placeholder="Motivo de tu consulta"
+                                required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">
+                                Mensaje
+                            </label>
+
+                            <textarea
+                                class="form-control"
+                                id="mensaje"
+                                name="mensaje"
+                                rows="4"
+                                placeholder="Escribí tu mensaje"
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-bolivia">
+                            Enviar mensaje
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <h5>Bolivia Turística</h5>
+                    <p>
+                        Descubrí la naturaleza, la cultura
+                        y los destinos de nuestro país.
+                    </p>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>Información de contacto</h5>
+                    <p>Nombre: Zerriech Asir Antelo Saldaña</p>
+                    <p>Ubicación: Santa Cruz de la Sierra, Bolivia</p>
+                    <p>Teléfono: +591 77087452</p>
+                    <p>Correo: zerriechantelo@gmail.com</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>Enlaces rápidos</h5>
+                    <p><a href="#inicio">Inicio</a></p>
+                    <p><a href="#servicios">Servicios</a></p>
+                    <p><a href="#destinos">Destinos</a></p>
+                    <p><a href="#contacto">Contacto</a></p>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <p class="text-center mb-0">
+                © 2026 Bolivia Turística. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JavaScript local -->
+    <script src="../../../../Working%20files/Zerriech%20Asir%20Antelo%20Saldana/U3%20-%20BOOTSTRAP%20EN%20LOCAL%20-%20IA/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
