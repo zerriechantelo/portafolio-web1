@@ -1,0 +1,40 @@
+/* Reglas CSS desde un archivo externo */
+
+/* Selector por ID para el título principal */
+#titulo {
+    color: blue;
+}
+
+/* Selector por clase para el párrafo explicativo */
+.p1 {
+    background-color: aqua;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* Selector por ID para la biografía */
+#biografia {
+    background-color: cadetblue;
+    overflow: auto;
+}
+
+/* Imagen de Lionel Messi */
+#biografia img {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Selector por clase para la lista de logros */
+.listalogros {
+    background-color: aquamarine;
+}
+
+/* Nombre del estudiante */
+.firma {
+    font-weight: bold;
+    color: #173b75;
+}
