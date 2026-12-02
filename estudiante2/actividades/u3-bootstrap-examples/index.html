@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ferrari | Pasión sobre ruedas</title>
+  <!-- Hoja de estilos local inspirada en la estructura de Bootstrap -->
+  <link rel="stylesheet" href="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20Bootstrap%20examples/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20Bootstrap%20examples/css/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="#inicio"><span class="shield">🐎</span><span>FERRARI</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a class="active" href="#inicio">Inicio</a><a href="#modelos">Modelos</a><a href="#carrusel">Carrusel</a><a href="#blog">Blog</a>
+    </div>
+    <a class="nav-cta" href="#modelos">Explorar <span>↗</span></a>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">PASIÓN · VELOCIDAD · LEYENDA</p>
+        <h1>La leyenda<br>sobre <span>ruedas.</span></h1>
+        <p class="hero-description">Descubre el mundo Ferrari: diseño italiano, innovación y emoción en cada curva.</p>
+        <a class="btn btn-red" href="#modelos">Descubrir modelos <span>→</span></a>
+      </div>
+      <div class="hero-caption"><span class="red-dot"></span> ICONOS QUE DESPIERTAN EMOCIONES</div>
+    </section>
+
+    <section class="section container" id="modelos">
+      <div class="section-heading"><div><p class="eyebrow red-text">INGENIERÍA ITALIANA</p><h2>Nuestros <span>modelos</span></h2><p class="muted">Diseñados para quienes viven la velocidad.</p></div><a class="text-link" href="#carrusel">Ver experiencia <span>→</span></a></div>
+      <div class="row cards-grid">
+        <article class="car-card"><img src="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20Bootstrap%20examples/img/sf90.jpg" alt="Ferrari rojo deportivo"><div class="card-body"><div class="card-top"><h3>SF90 Stradale</h3><span class="tag">HÍBRIDO</span></div><p>Potencia extraordinaria con tecnología híbrida.</p><div class="card-bottom"><span class="price">Desde $520.000</span><button class="btn btn-outline details-btn" data-car="SF90 Stradale">Ver detalles ↗</button></div></div></article>
+        <article class="car-card"><img src="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20Bootstrap%20examples/img/296gtb.jpg" alt="Ferrari amarillo deportivo"><div class="card-body"><div class="card-top"><h3>296 GTB</h3><span class="tag">BERLINETTA</span></div><p>Agilidad, precisión y una experiencia intensa.</p><div class="card-bottom"><span class="price">Desde $410.000</span><button class="btn btn-outline details-btn" data-car="296 GTB">Ver detalles ↗</button></div></div></article>
+        <article class="car-card"><img src="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20Bootstrap%20examples/img/roma.jpg" alt="Ferrari negro elegante"><div class="card-body"><div class="card-top"><h3>Ferrari Roma</h3><span class="tag">GRAN TURISMO</span></div><p>Elegancia contemporánea con espíritu deportivo.</p><div class="card-bottom"><span class="price">Desde $320.000</span><button class="btn btn-outline details-btn" data-car="Ferrari Roma">Ver detalles ↗</button></div></div></article>
+        <article class="car-card"><img src="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20Bootstrap%20examples/img/488pista.jpg" alt="Ferrari rojo de competición"><div class="card-body"><div class="card-top"><h3>488 Pista</h3><span class="tag">DEPORTIVO</span></div><p>Inspirado en la competición, hecho para destacar.</p><div class="card-bottom"><span class="price">Desde $360.000</span><button class="btn btn-outline details-btn" data-car="488 Pista">Ver detalles ↗</button></div></div></article>
+      </div>
+    </section>
+
+    <section class="feature-row container" id="carrusel">
+      <div class="feature-carousel">
+        <img id="slideImage" src="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20Bootstrap%20examples/img/f1.jpg" alt="Ferrari en una pista de carreras">
+        <div class="feature-overlay"><p class="eyebrow red-text" id="slideEyebrow">ESPÍRITU DE COMPETICIÓN</p><h2 id="slideTitle">Nacidos para<br>la pista.</h2><p id="slideText">La pasión de la Fórmula 1 impulsa cada innovación.</p><a class="btn btn-red" href="#blog">Conoce la historia →</a></div>
+        <div class="slide-controls"><button id="prevSlide" aria-label="Anterior">←</button><span id="slideCount">01 / 03</span><button id="nextSlide" aria-label="Siguiente">→</button></div>
+      </div>
+      <aside class="blog-panel" id="blog"><div class="blog-heading"><div><p class="eyebrow red-text">HISTORIAS FERRARI</p><h2>En el <span>blog</span></h2></div><span class="blog-mark">F.</span></div>
+        <article class="blog-item"><img src="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20Bootstrap%20examples/img/blog1.jpg" alt="Detalle de un automóvil"><div><p class="blog-date">DISEÑO · 12 MAY 2026</p><h3>Una leyenda italiana</h3><p>El carácter que convirtió a Ferrari en un símbolo.</p></div></article>
+        <article class="blog-item"><img src="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20Bootstrap%20examples/img/blog2.jpg" alt="Carreras de Ferrari"><div><p class="blog-date">CARRERAS · 05 MAY 2026</p><h3>La emoción de la F1</h3><p>Tecnología y trabajo en equipo al límite.</p></div></article>
+        <article class="blog-item"><img src="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20Bootstrap%20examples/img/blog3.jpg" alt="Interior deportivo"><div><p class="blog-date">DETALLES · 28 ABR 2026</p><h3>Diseño en cada detalle</h3><p>La unión de artesanía, comodidad y potencia.</p></div></article>
+      </aside>
+    </section>
+    <section class="quote-band"><p>“La pasión no se explica. <span>Se conduce.”<span><p>jorge Sebastian villarroel Guzaman</p></span> </span></p><span class="quote-line"></span><small>FERRARI · PASSIONE SENZA LIMITI</small></section>
+  </main>
+  <footer><a class="brand" href="#inicio"><span class="shield">🐎</span><span>FERRARI</span></a><p>Un homenaje al diseño y la velocidad italiana.</p><div class="footer-links"><a href="#inicio">Inicio</a><a href="#modelos">Modelos</a><a href="#blog">Blog</a></div><small>Proyecto académico · Diseño web con HTML, CSS y JavaScript</small></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20Bootstrap%20examples/js/main.js"></script>
+</body>
+</html>
