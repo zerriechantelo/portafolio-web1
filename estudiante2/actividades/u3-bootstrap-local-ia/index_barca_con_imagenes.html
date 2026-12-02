@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FC Barcelona | Més que un club</title>
+    <!--VINCULAR EL ARCHIVO CSS BOOTS-->
+    <link rel="stylesheet" href="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20BOOTSTRAP%20EN%20LOCAL%20-%20IA/css/bootstrap.min.css">
+    <style>
+        :root {
+            --azul: #004D98;
+            --grana: #A50044;
+            --oro: #EDBB00;
+        }
+
+        .navbar-barca { background: linear-gradient(90deg, var(--azul) 50%, var(--grana) 50%); }
+        .navbar-barca .nav-link { color: #fff; }
+        .navbar-barca .nav-link:hover,
+        .navbar-barca .nav-link.active { color: var(--oro); }
+
+        /* Imágenes del carousel con la misma altura, sin deformarse */
+        .carousel-item img { height: 65vh; min-height: 280px; object-fit: cover; }
+        .carousel-caption { background: rgba(0, 0, 0, .45); border-radius: .5rem; }
+
+        .titulo-seccion { color: var(--azul); }
+        .card { border-top: 4px solid var(--grana); }
+        .card-title { color: var(--azul); }
+
+        .btn-barca { background: var(--grana); border-color: var(--grana); color: #fff; }
+        .btn-barca:hover { background: var(--azul); border-color: var(--azul); color: #fff; }
+        .form-control:focus { border-color: var(--azul); box-shadow: 0 0 0 .25rem rgba(0, 77, 152, .25); }
+
+        .footer-barca { background: var(--azul); border-top: 6px solid var(--grana); }
+        .footer-barca h2 { color: var(--oro); }
+    </style>
+</head>
+<body>
+
+    <!-- ENCABEZADO + NAVBAR (5 opciones) -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-barca fixed-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#inicio">FC Barcelona<p>Jorge Villarroel </p> </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                        aria-expanded="false" aria-label="Mostrar menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#club">El club</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#pie">Nosotros</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="inicio">
+
+        <!-- CAROUSEL (4 imágenes locales) -->
+        <section id="galeria" style="padding-top: 56px;">
+            <div id="carouselPrincipal" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselPrincipal" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Imagen 1"></button>
+                    <button type="button" data-bs-target="#carouselPrincipal" data-bs-slide-to="1" aria-label="Imagen 2"></button>
+                    <button type="button" data-bs-target="#carouselPrincipal" data-bs-slide-to="2" aria-label="Imagen 3"></button>
+                    <button type="button" data-bs-target="#carouselPrincipal" data-bs-slide-to="3" aria-label="Imagen 4"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://storage.googleapis.com/pr-newsroom-wp/1/2022/03/SGB9484-scaled.jpg" class="d-block w-100" alt="FC Barcelona - imagen 1">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2>Més que un club</h2>
+                            <p>Pasión blaugrana desde 1899.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://fotografias.antena3.com/clipping/cmsimages01/2022/03/15/3E9E4EC3-039E-4EA1-8D9E-D76CC5C7C8E2/spotify-nuevo-patrocinador-barcelona_69.jpg?crop=3751%2C2110%2Cx1%2Cy0&format=jpg&height=720&optimize=low&width=1280" class="d-block w-100" alt="FC Barcelona - imagen 2">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2>El Camp Nou</h2>
+                            <p>La casa del Barça.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://www.fcbarcelona.com/fcbarcelona/photo/2022/03/25/eca021c6-af38-48c4-a6b2-cd89a7fabfce/WhatsApp-Image-2022-03-25-at-11.13.31-AM.jpeg" class="d-block w-100" alt="FC Barcelona - imagen 3">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2>Momentos inolvidables</h2>
+                            <p>Una historia llena de títulos y de fútbol.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://www.worldatlas.com/r/w1200/upload/aa/1a/db/shutterstock-1521106295.jpg" class="d-block w-100" alt="FC Barcelona - imagen 4">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2>Visca el Barça</h2>
+                            <p>Una afición que no se rinde.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselPrincipal" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselPrincipal" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- CONTENIDO: 3 TARJETAS (sistema de grillas) -->
+        <section id="club" class="container py-5">
+            <h2 class="text-center titulo-seccion mb-2">BIENVENIDO AMI PAGINA SOBRE EL BARCELONA FC </h2>
+            <p class="text-center text-body-secondary mb-5">Tres claves para entender al Barça.</p>
+
+            <!-- 1 columna en celular, 2 en tablet, 3 en escritorio -->
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <article class="col">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Historia</h3>
+                            <p class="card-text">El club fue fundado en Barcelona el 29 de noviembre de 1899 por Joan Gamper junto a un grupo de aficionados al fútbol. Desde entonces es uno de los clubes más importantes del mundo.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#contacto" class="btn btn-barca">Escríbenos</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="card-title h5">El estadio</h3>
+                            <p class="card-text">El Camp Nou es el estadio del club y uno de los más grandes de Europa. Sus gradas azules y grana son el escenario donde el equipo juega como local.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#contacto" class="btn btn-barca">Escríbenos</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="card-title h5">La Masia</h3>
+                            <p class="card-text">La Masia es la academia de formación del club. Allí se han formado muchos jugadores que luego llegaron al primer equipo, y es parte de la identidad del Barça.</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 pb-3">
+                            <a href="#contacto" class="btn btn-barca">Escríbenos</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <section id="contacto" class="bg-body-tertiary py-5">
+            <div class="container">
+                <h2 class="text-center titulo-seccion mb-4">Contáctanos</h2>
+
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-10 col-lg-8">
+                        <form id="formContacto" class="row g-3 needs-validation" novalidate>
+                            <div class="col-md-6">
+                                <label for="nombre" class="form-label">Nombre</label>
+                                <input type="text" class="form-control" id="nombre" required>
+                                <div class="invalid-feedback">Escribe tu nombre.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="correo" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="correo" required>
+                                <div class="invalid-feedback">Escribe un correo válido.</div>
+                            </div>
+                            <div class="col-12">
+                                <label for="asunto" class="form-label">Asunto</label>
+                                <input type="text" class="form-control" id="asunto" required>
+                                <div class="invalid-feedback">Escribe el asunto.</div>
+                            </div>
+                            <div class="col-12">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" rows="5" required></textarea>
+                                <div class="invalid-feedback">Escribe tu mensaje.</div>
+                            </div>
+                            <div class="col-12 text-end">
+                                <button type="submit" class="btn btn-barca">Enviar mensaje</button>
+                            </div>
+                        </form>
+
+                        <div id="alertaExito" class="alert alert-success mt-3 d-none" role="alert">
+                            ¡Mensaje enviado! Te responderemos pronto.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA: información de contacto y enlaces -->
+    <footer id="pie" class="footer-barca text-light pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <section class="col-12 col-md-4">
+                    <h2 class="h5">FC Barcelona</h2>
+                    <p>Sitio de práctica sobre el Barça</p>
+                    <p>Jorge Sebastian Villarroel Guzman</p>
+                </section>
+
+                <section class="col-6 col-md-4">
+                    <h2 class="h5">Enlaces</h2>
+                    <ul class="list-unstyled">
+                        <li><a href="#inicio" class="link-light link-underline-opacity-0 link-underline-opacity-75-hover">Inicio</a></li>
+                        <li><a href="#galeria" class="link-light link-underline-opacity-0 link-underline-opacity-75-hover">Galería</a></li>
+                        <li><a href="#club" class="link-light link-underline-opacity-0 link-underline-opacity-75-hover">El club</a></li>
+                        <li><a href="#contacto" class="link-light link-underline-opacity-0 link-underline-opacity-75-hover">Contacto</a></li>
+                        <li><a href="https://www.fcbarcelona.com" target="_blank" rel="noopener" class="link-light link-underline-opacity-0 link-underline-opacity-75-hover">Web oficial</a></li>
+                    </ul>
+                </section>
+
+                <section class="col-6 col-md-4">
+                    <h2 class="h5">Contacto</h2>
+                    <address class="mb-0">
+                        Barcelona, España<br>
+                        Tel: <a href="tel:+509 69278835" class="link-light">+509 69278835</a><br>
+                        Correo: <a href="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20BOOTSTRAP%20EN%20LOCAL%20-%20IA/arelymichel819@gmail.com" class="link-light">arelymichel819@gmail.com</a>
+                    </address>
+                </section>
+            </div>
+
+            <hr class="border-light opacity-25 mt-4">
+            <p class="text-center small mb-0">&copy; 2026 Sitio de práctica. Proyecto educativo sin fines comerciales.</p>
+        </div>
+    </footer>
+
+    <!-- VINCULAMOS EL ARCHIVO JS DE BOOTS-->
+    <script src="../../../../Working%20files/Jorge%20Sebastian%20Villarroel%20Guzman/U3%20-%20BOOTSTRAP%20EN%20LOCAL%20-%20IA/js/bootstrap.bundle.min.js"></script>
+    <script>
+        //CODIGO JAVASCRIPT
+        // Validación del formulario de contacto
+        const formulario = document.getElementById('formContacto');
+        const alertaExito = document.getElementById('alertaExito');
+
+        formulario.addEventListener('submit', function (evento) {
+            evento.preventDefault();
+
+            if (!formulario.checkValidity()) {
+                evento.stopPropagation();
+                formulario.classList.add('was-validated');
+                return;
+            }
+
+            // Aquí iría el envío real (backend). Por ahora solo mostramos un aviso.
+            alertaExito.classList.remove('d-none');
+            formulario.reset();
+            formulario.classList.remove('was-validated');
+        });
+    </script>
+</body>
+</html>
